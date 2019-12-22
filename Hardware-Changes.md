@@ -6,5 +6,5 @@ The first-produced LUNA hardware.
 
 ### Issues and Fixes
 
-* :bangbang: The pinout for the primary 1V1 regulator was captured incorrectly. Pin 5 (NC) was improperly indicated as the regulator's output, rather than Pin 4 (VOUT). 
+* :bangbang: The pinout for the primary 1V1 regulator (U4) was captured incorrectly. Pin 5 (NC) was improperly indicated as the regulator's output, rather than Pin 4 (VOUT). 
   * __Fix__: Pin 5 (NC) does not appear to have an internal bond-wire, and accordingly it should be safe to simply bridge pins 4 and 5 to properly connect VOUT to the 1V1 rail. This can be accomplished readily with a 0402 0R resistor. 
