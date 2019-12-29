@@ -10,3 +10,5 @@ The first-produced LUNA hardware.
   * __Fix__: Pin 5 (NC) does not appear to have an internal bond-wire, and accordingly it should be safe to simply bridge pins 4 and 5 to properly connect VOUT to the 1V1 rail. This can be accomplished readily with a 0402 0R resistor. 
 * :warning: The symbols for the FPGA-attached LEDs were captured backwards in the schematic.
   * __Fix__: Place the LEDs according to the silkscreen; they should be placed 180-degrees from the schematic orientation.
+* :-1: The silkscreen incorrectly refers to LUNA as a USB hacking "mutitool".
+  * __Fix__: Let your brain automatically correct the typo to "multitool".
