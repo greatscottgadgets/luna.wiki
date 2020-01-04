@@ -1,9 +1,9 @@
 The following USB Vendor ID (VID)/ Product ID (PID) pairs are currently allocated for LUNA projects:
 
-Vendor ID | Product ID | Purpose                  | Source
-----------|------------|--------------------------|----------
-  16D0    |    05A5    | Primary VID/PID          | Kate (@ktemkin)'s "pid-sublet" allocations
-  16D0    |    0F3B    | General experimental use | Kate (@ktemkin)'s "pid-sublet" allocations
+Vendor ID | Product ID | Purpose             | Source
+----------|------------|---------------------|----------
+  16D0    |    05A5    | Primary VID/PID     | Kate (@ktemkin)'s "pid-sublet" allocations
+  16D0    |    0F3B    | General experiments | Kate (@ktemkin)'s "pid-sublet" allocations
 
 
 Some notes:
