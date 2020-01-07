@@ -18,9 +18,9 @@ debug uC           | ✅   | can configure FPGA over USB
 FPGA               | ✅   | can be configured and drive I/O
 USB power switches | ✅   | can power port A or provide power passthrough
 SPI flash          |       | can be flashed, and can be used by FPGA for MSPI config
-Host PHY | |
-Sideband PHY | |
-Target PHY | |
+Host USB | |
+Sideband USB | ⏳  |
+Target USB | |
 RAM | |
 I/O | ✔️   | buttons, leds, user/io
 
