@@ -4,7 +4,7 @@ This page documents the various test status of each of the major hardware featur
 
 Component          | r0.1 | notes
 -------------------|------|--------
-Voltage Rails      | ⚠️ 1  |
+Voltage Rails      | ✔️    |
 debug uC           | ✅   |
 FPGA               | ✅   |
 USB power switches | ✅   | 
@@ -12,4 +12,11 @@ SPI flash          |       |
 Host PHY | |
 Sideband PHY | |
 Target PHY | |
-I/O | | 
+I/O | ✅  | 
+
+Notations | meaning
+----------|---
+✅ | PASS
+✔️ | PASS with warnings or minor fixes in ECNs
+✖️  | FAIL, but can pass with plausible mods in the ECNs
+❌ | FAIL
