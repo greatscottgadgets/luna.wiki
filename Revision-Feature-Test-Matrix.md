@@ -6,6 +6,7 @@ Notations | meaning
 ✔️ | PASS with warnings or minor fixes in ECNs
 ✖️  | FAIL, but can pass with plausible mods in the ECNs
 ❌ | FAIL
+⏳ | partially tested; no fails *yet*
  | | untested
 
 ## Major Components
