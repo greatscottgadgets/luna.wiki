@@ -21,6 +21,7 @@ SPI flash          |       | can be flashed, and can be used by FPGA for MSPI co
 Host PHY | |
 Sideband PHY | |
 Target PHY | |
+RAM | |
 I/O | ✔️   | buttons, leds, user/io
 
 
