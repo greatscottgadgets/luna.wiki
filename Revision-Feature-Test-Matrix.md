@@ -18,8 +18,9 @@ debug uC           | ✅   | can configure FPGA over USB
 FPGA               | ✅   | can be configured and drive I/O
 USB power switches | ✅   | can power port A or provide power passthrough
 SPI flash          |       | can be flashed, and can be used by FPGA for MSPI config
-Host USB | | ULPI PHY can communicate correctly and detect USB events
-Sideband USB | ⏳  | PHY can communicate; uC can communicate; switching between works
+Host USB | ⏳ | ULPI PHY can communicate correctly and detect USB events
+Sideband USB (uC)| ✅   | uC can communicate over USB and 
+Sideband USB (PHY)|    | FPGA can grab the USB lines and use them for its USB PHY
 Target USB | ⏳  | ULPI PHY can communicate correctly and detect USB events
 RAM | |
 I/O | ✔️   | buttons, leds, user/io
