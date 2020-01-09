@@ -7,6 +7,7 @@ Notations | meaning
 ✖️  | FAIL, but can pass with plausible mods in the ECNs
 ❌ | FAIL
 ⏳ | partially tested; no fails *yet*
+✅ ⏳ | mostly tested; no fails *yet*
  | | untested
 
 ## Major Components
@@ -18,9 +19,9 @@ debug uC           | ✅   | can configure FPGA over USB
 FPGA               | ✅   | can be configured and drive I/O
 USB power switches | ✅   | can power port A or provide power passthrough
 SPI flash          |       | can be flashed, and can be used by FPGA for MSPI config
-Host USB | |
-Sideband USB | ⏳  |
-Target USB | |
+Host USB | | ULPI PHY can communicate correctly and detect USB events
+Sideband USB | ⏳  | PHY can communicate; uC can communicate; switching between works
+Target USB | ⏳  | ULPI PHY can communicate correctly and detect USB events
 RAM | |
 I/O | ✔️   | buttons, leds, user/io
 
