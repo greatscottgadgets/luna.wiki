@@ -17,7 +17,7 @@ Voltage Rails      | ✔️    | 5V or'ing, 3V3 reg, 2V5 reg, 1V8 reg, 1V1 reg
 debug uC           | ✅   | can configure FPGA over USB
 FPGA               | ✅   | can be configured and drive I/O
 USB power switches | ✅   | can power port A or provide power passthrough
-SPI flash          | ⏳   | can be flashed, and can be used by FPGA for MSPI config
+SPI flash          | ✅    | can be flashed, and can be used by FPGA for MSPI config
 Host USB | ✅  | ULPI PHY can communicate correctly and detect USB events
 Sideband USB (uC)| ✅   | uC can communicate over USB and load firmware/gateware 
 Sideband USB (PHY)| ⏳    | FPGA can grab the USB lines and use them for its USB PHY
