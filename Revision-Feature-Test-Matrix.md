@@ -22,7 +22,7 @@ Host USB | ✅  | ULPI PHY can communicate correctly and detect USB events
 Sideband USB (uC)| ✅   | uC can communicate over USB and load firmware/gateware 
 Sideband USB (PHY)| ⏳    | FPGA can grab the USB lines and use them for its USB PHY
 Target USB | ✅   | ULPI PHY can communicate correctly and detect USB events
-RAM | |
+RAM | ✅  | can communicate and issue commands to the DRAM module
 I/O | ✔️   | buttons, leds, user/io
 
 
