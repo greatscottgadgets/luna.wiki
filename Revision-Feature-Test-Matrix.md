@@ -9,7 +9,7 @@ Notations | meaning
 ⏳ | partially tested; no fails *yet*
  | | untested
 
-## Major Components / Basic Functionality
+## Major Components / Basic Functionality ("smoke tests")
 
 Component          | r0.1 | general criteria
 -------------------|------|--------
@@ -20,7 +20,7 @@ USB power switches | ✅   | can power port A or provide power passthrough
 SPI flash          | ✅    | can be flashed, and can be used by FPGA for MSPI config
 Host USB | ✅  | ULPI PHY can communicate correctly and detect USB events
 Sideband USB (uC)| ✅   | uC can communicate over USB and load firmware/gateware 
-Sideband USB (PHY)| ⌛️     | FPGA can grab the USB lines and use them for its USB PHY
+Sideband USB (PHY)| ✅      | FPGA can grab the USB lines and use them for its USB PHY
 Target USB | ✅   | ULPI PHY can communicate correctly and detect USB events
 RAM | ✅  | can communicate and issue commands to the DRAM module
 I/O | ✔️   | buttons, leds, user/io
