@@ -17,4 +17,4 @@ Several 'gotcha's still exist when dealing with domain crossings. In particular,
 
 Derived clock domains, such as `fast_out`, are _explicitly not in phase_. Accordingly, these signals should not be sampled directly from any of the primary clock domains.
 
-The `fast_out` domain is used exclusively for output. It can perform simple assignments using control signals in the `fast` domain, allowing it to drive I/O signals that lag the primary clock domain by a half-cycle. This is particularly useful when interfacing with RAM; which requires values to stabilize before their relevant edges.
+The `fast_out` domain is used exclusively for output. It can perform simple assignments using control signals in the `fast` domain, allowing it to drive I/O signals that lag the primary clock domain by a half-cycle. This is particularly useful when interfacing with RAM; which requires signals to stabilize before their relevant edges.
