@@ -1,4 +1,4 @@
-The LUNA gateware uses three primary clock domains:
+The LUNA gateware uses three primary clock domains, as well as derived domains:
 
 Domain | frequency | components | purpose
 ---|---|---|---
