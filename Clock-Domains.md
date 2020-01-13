@@ -3,6 +3,7 @@ The LUNA gateware uses three primary clock domains:
 Domain | frequency | components | purpose
 ---|---|---|---
 fast | 240 MHz | RAM | fast clock domain for things that need fast transfers
+fast_out | 240 MHz | RAM | fast clock domain, but 180° out of phase; for I/O that needs to be offset from the fast clock
 sync | 120 MHz | * | general clock domain for typical synchronous logic
 ulpi | 60 MHz | PHYs | clock domain for working with ULPI PHYs 
 
