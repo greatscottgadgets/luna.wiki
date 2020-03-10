@@ -57,3 +57,19 @@ If your device shows up as a LUNA board, congratulations! You're ready to move o
 Optionally, you can reversibly lock the bootloader region of the Debug Controller, preventing you from accidentally overwriting the bootloader. This is most useful for users developing code for the Debug Controller.
 
 If you choose to lock the bootloader, you should lock the first `4KiB` of flash. Note that currently, the bootloader lock feature of _Black Magic Probe_ devices always locks `8KiB` of flash; and thus cannot be used for LUNA.
+
+## Build/upload Apollo
+
+The next bringup step is to upload the _Apollo_ Debug Controller firmware, which will provide an easy way to interface with the board's FPGA and any gateware running on it. The Apollo firmware is located in `firmware/apollo`.
+
+You can build and run the firmware in one step by invoking `make`. In order to ensure your firmware matches the hardware it's running on, you'll need to provide the hardware revision using the `BOARD_REVISION_MAJOR` and `BOARD_REVISION_MINOR` make variables. 
+
+The board's hardware revision is printed on its silkscreen in a `r(MAJOR).(MINOR)` format. Board `r0.2` would have a `BOARD_REVISION_MAJOR=0` and a `BOARD_REVISION_MINOR=2`.
+
+_Note: if your board silkscreen ends in a `+`, this board's hardware design is from a revision between releases; and thus may require firmware or gateware tweaks to work properly. Typically, ignoring this plus will work properly -- so `r0.1+` would be captured as `BOARD_REVISION_MAJOR=0` and `BOARD_REVISION_MINOR=1`.
+
+An example invocation for a `r0.2` board might be:
+
+```sh
+$ make BOARD_REVISION_MAJOR=0 BOARD_REVISION_MINOR=1 dfu
+```
