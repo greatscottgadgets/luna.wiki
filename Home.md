@@ -9,5 +9,7 @@ LUNA is a lightweight USB-hacking multi-tool. It's also a very much a work in pr
 * [[Hardware Changes]] (ECNs)
 
 ### Gateware Documentation
-
 * [[Clock Domains]]
+
+### Software Documentation
+* [[Installing the python module]]
