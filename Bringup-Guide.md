@@ -11,3 +11,5 @@ This guide is intended to help you bring up a LUNA board you've built yourself. 
 
 The high-level process for bringing up your board is as follows:
 
+1. Compile and upload the _Saturn-V_ bootloader, which allows Debug Controller to program itself.
+2. Compile and upload the _Apollo_ Debug Controller firmware, which allows FPGA configuration & flashing; and provides debug interfaces for working with the FPGA.
