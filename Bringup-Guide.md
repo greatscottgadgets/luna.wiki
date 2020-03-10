@@ -1,6 +1,6 @@
 This guide is intended to help you bring up a LUNA board you've built yourself. If you've received your board from Great Scott Gadgets, it should already be set up, and you shouldn't need to follow these steps.
 
-# Prerequisites
+## Prerequisites
 
 * A LUNA board with a populated _Debug Controller_ microprocessor. This is the SAMD microprocessor located in the Debug section at the bottom of the board.
 * A programmer capable of uploading firmware via SWD. Examples include the [Black Magic Probe](https://github.com/blacksphere/blackmagic); the [Segger J-Link](https://www.segger.com/products/debug-probes/j-link/), and many [OpenOCD compatible boards](http://openocd.org/doc/html/Debug-Adapter-Hardware.html).
