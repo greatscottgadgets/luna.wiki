@@ -42,7 +42,7 @@ $ arm-none-eabi-gdb -nx --batch \
 
 If your programmer works best with `.bin` files, be sure to upload the `bootloader.bin` to the start of flash (address `0x00000000`).
 
-Once the bootloader is installed, you should see LED 'A' blinking rapidly. This is the indication that your board is in Recovery Mode (RVM), and can be programmed via DFU.
+Once the bootloader is installed, you should see LED `A` blinking rapidly. This is the indication that your board is in Recovery Mode (RVM), and can be programmed via DFU.
 
 You can verify that the board is DFU-programmable by running `dfu-util`:
 
@@ -72,4 +72,35 @@ An example invocation for a `r0.2` board might be:
 $ make BOARD_REVISION_MAJOR=0 BOARD_REVISION_MINOR=2 dfu
 ```
 
-Once programming is complete, only LED 'E' should be blinking; indicating that the Apollo firmware is idle.
+Once programming is complete, only LED `E` should be blinking; indicating that the Apollo firmware is idle.
+
+## Running Self-Tests
+
+The final step of bringup is to validate the functionality of your hardware. This is most easily accomplished by running LUNA's interactive self-test applet.
+
+Before you can run the applet, you'll need to have a working `luna` development environment. See [[Setting up the development environment]] to get your environment set up.
+
+Next, we can check to make sure your LUNA board is recognized by the LUNA toolchain. Running the `luna-dev info` command will list any detected devices:
+
+```sh
+$ luna-dev info
+Detected a LUNA device!
+    Hardware: LUNA r0.2
+    Serial number: <snip>
+```
+
+Once you've validated connectivity, you're ready to try running the `interactive-test` applet. From the root of the repository:
+
+```sh
+$ python3 applets/interactive-test.sh
+```
+
+# Troubleshooting
+
+### Issue: some of the build files weren't found; `make` produces a message like `no rule to make target`.
+
+Chances are, your clone of LUNA is was pulled down without its submodules. You can pull down the relevant submodules using `git`:
+
+```sh
+$ git submodule update --init
+```
