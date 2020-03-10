@@ -11,8 +11,8 @@ Notations | meaning
 
 ## Major Components / Basic Functionality ("smoke tests")
 
-Component          | r0.1 | r0.2| general criteria
--------------------|------|--------
+Component          | r0.1 | r0.2 | general criteria
+-------------------|------|------|--------
 Voltage Rails      | ✔️  | ✅ | 5V or'ing, 3V3 reg, 2V5 reg, 1V8 reg, 1V1 reg
 debug uC           | ✅ | ✅ | can configure FPGA over USB
 FPGA               | ✅ | ✅ | can be configured and drive I/O
