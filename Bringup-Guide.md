@@ -64,9 +64,7 @@ The next bringup step is to upload the _Apollo_ Debug Controller firmware, which
 
 You can build and run the firmware in one step by invoking `make`. In order to ensure your firmware matches the hardware it's running on, you'll need to provide the hardware revision using the `BOARD_REVISION_MAJOR` and `BOARD_REVISION_MINOR` make variables. 
 
-The board's hardware revision is printed on its silkscreen in a `r(MAJOR).(MINOR)` format. Board `r0.2` would have a `BOARD_REVISION_MAJOR=0` and a `BOARD_REVISION_MINOR=2`.
-
-_Note: if your board silkscreen ends in a `+`, this board's hardware design is from a revision between releases; and thus may require firmware or gateware tweaks to work properly. Typically, ignoring this plus will work properly -- so `r0.1+` would be captured as `BOARD_REVISION_MAJOR=0` and `BOARD_REVISION_MINOR=1`.
+The board's hardware revision is printed on its silkscreen in a `r(MAJOR).(MINOR)` format. Board `r0.2` would have a `BOARD_REVISION_MAJOR=0` and a `BOARD_REVISION_MINOR=2`. If your board's revision ends in a `+`, do not include it in the revision number.
 
 An example invocation for a `r0.2` board might be:
 
