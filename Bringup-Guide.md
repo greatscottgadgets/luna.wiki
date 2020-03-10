@@ -104,3 +104,7 @@ Chances are, your clone of LUNA is was pulled down without its submodules. You c
 ```sh
 $ git submodule update --init
 ```
+
+#### Issue: the `luna-dev info` doesn't see a connected board.
+
+On Linux, this can be caused by a permissions issue. Check first for the presence of your device using `lsusb`; if you see a device with the VID/PID `16d0:05a5`, your board is present -- and you likely have a permissions issue. You'll likely need to install permission-granting udev rules.
