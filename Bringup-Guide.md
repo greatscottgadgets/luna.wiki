@@ -71,3 +71,5 @@ An example invocation for a `r0.2` board might be:
 ```sh
 $ make BOARD_REVISION_MAJOR=0 BOARD_REVISION_MINOR=2 dfu
 ```
+
+Once programming is complete, only LED 'E' should be blinking; indicating that the Apollo firmware is idle.
