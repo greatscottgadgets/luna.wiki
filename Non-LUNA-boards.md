@@ -8,6 +8,7 @@ Boards that run the Apollo _Debug Controller_ firmware are treated very similarl
  * The board's `BOARD_REVISION_MINOR` should be used from the table below:
  
 
+ 
 Minor | External Board Manufacturer | External Board Name
 ------|-----------------------------|-----------------------
 0     | Great Scott Gadgets         | Daisho
