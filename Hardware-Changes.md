@@ -1,5 +1,19 @@
 LUNA is very much a work in progress, with each revision attempting to improve on previous ones. This document lists the changes in each produced revision, and any fixes needed to make a given revision fully functional.
 
+## Revision 0.2
+
+Currently, there are no known issues with `r0.2` of LUNA. This is the most up-to-date hardware.
+
+
+## Revision 0.1+
+
+Revisions between `r0.1` and `r0.2` are compatible with `r0.1` hardware, but fix the following:
+
+   * The regulator pin-out is corrected; no modifications are required for all voltage rails to function.
+   * The LED symbols are corrected in the schematic.
+   * The word 'multitool' is now spelled correctly.
+
+
 ## Revision 0.1
 
 The first-produced LUNA hardware. 
