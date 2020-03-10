@@ -13,3 +13,6 @@ The high-level process for bringing up your board is as follows:
 
 1. Compile and upload the _Saturn-V_ bootloader, which allows Debug Controller to program itself.
 2. Compile and upload the _Apollo_ Debug Controller firmware, which allows FPGA configuration & flashing; and provides debug interfaces for working with the FPGA.
+3. Install the LUNA tools, and run through the self-test procedures to validate that your board is working.
+
+## Saturn-V
