@@ -6,7 +6,7 @@ Boards that run the Apollo _Debug Controller_ firmware are treated very similarl
 
  * The board's `BOARD_REVISION_MAJOR` should be set to `0xFF (-1 or 255)`, which is reserved for non-LUNA boards.
  * The board's `BOARD_REVISION_MINOR` should be used from the table below:
-
+ 
 
 Minor | External Board Manufacturer | External Board Name
 ------|-----------------------------|-----------------------
