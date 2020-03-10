@@ -56,4 +56,4 @@ If your device shows up as a LUNA board, congratulations! You're ready to move o
 
 Optionally, you can reversibly lock the bootloader region of the Debug Controller, preventing you from accidentally overwriting the bootloader. This is most useful for users developing code for the Debug Controller.
 
-If you choose to lock the bootloader, you should lock the first 4K of flash. Note that currently, the bootloader lock feature of _Black Magic Probe_ devices always locks 8K of flash; and thus cannot be used for LUNA.
+If you choose to lock the bootloader, you should lock the first `4KiB` of flash. Note that currently, the bootloader lock feature of _Black Magic Probe_ devices always locks `8KiB` of flash; and thus cannot be used for LUNA.
