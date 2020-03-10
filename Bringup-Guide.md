@@ -15,7 +15,7 @@ The high-level process for bringing up your board is as follows:
 2. Compile and upload the _Apollo_ Debug Controller firmware, which allows FPGA configuration & flashing; and provides debug interfaces for working with the FPGA.
 3. Install the `luna` tools, and run through the self-test procedures to validate that your board is working.
 
-## Saturn-V
+## Build/upload Saturn-V
 
 The "recovery mode (RVM)" bootloader for LUNA boards is named _Saturn-V_; as it's the first stage in "getting to LUNA". The bootloader is located in the `firmware/saturn-v` folder.
 
@@ -39,3 +39,20 @@ $ arm-none-eabi-gdb -nx --batch \
 	-ex 'kill' \
 	bootloader.elf
 ```
+
+If your programmer works best with `.bin` files, be sure to upload the `bootloader.bin` to the start of flash (address `0x00000000`).
+
+Once the bootloader is installed, you should see LED 'A' blinking rapidly. This is the indication that your board is in Recovery Mode (RVM), and can be programmed via DFU.
+
+You can verify that the board is DFU-programmable by running `dfu-util`:
+
+```sh
+$ dfu-util --list
+```
+
+If your device shows up as a LUNA board, congratulations! You're ready to move on to the next step.
+
+### Optional: Bootloader Locking
+
+Optionally, you can reversibly lock the bootloader region of the Debug Controller, preventing you from accidentally overwriting the bootloader. This is most useful for users developing code for the Debug Controller.
+
