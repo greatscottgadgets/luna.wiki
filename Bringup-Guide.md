@@ -69,5 +69,5 @@ The board's hardware revision is printed on its silkscreen in a `r(MAJOR).(MINOR
 An example invocation for a `r0.2` board might be:
 
 ```sh
-$ make BOARD_REVISION_MAJOR=0 BOARD_REVISION_MINOR=1 dfu
+$ make BOARD_REVISION_MAJOR=0 BOARD_REVISION_MINOR=2 dfu
 ```
