@@ -26,7 +26,7 @@ $ cd firmware/saturn-v
 $ make
 ```
 
-The build should yield two useful build products: `bootloader.elf` and `bootloader.bin`; your DFU programmer will likely consume one of these two files.
+The build should yield two useful build products: `bootloader.elf` and `bootloader.bin`; your SWD programmer will likely consume one of these two files.
 
 Next, connect your SWD programmer to the header labeled `uC`, and upload bootloader image. If you're using the Black Magic Probe, this might look like:
 
