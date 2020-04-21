@@ -92,7 +92,7 @@ Detected a LUNA device!
 Once you've validated connectivity, you're ready to try running the `interactive-test` applet. From the root of the repository:
 
 ```sh
-$ python3 applets/interactive-test.sh
+$ python3 applets/interactive-test.py
 ```
 
 # Troubleshooting
