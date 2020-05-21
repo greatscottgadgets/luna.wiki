@@ -2,7 +2,14 @@ LUNA is very much a work in progress, with each revision attempting to improve o
 
 ## Revision 0.2
 
-Currently, there are no known issues with `r0.2` of LUNA. This is the most up-to-date hardware.
+Currently, there are no major issues with `r0.2` of LUNA. This is the most up-to-date hardware.
+
+### Issues and Fixes
+
+* :warning: The 60 MHz oscillator (Y1) appears to have too much jitter for the USB PHYs. This can result in failures of sustained USB transfers.
+  * __Fix__: Replace Y1 with SIT1602BC-73-33E-60.000000E.
+* :warning: The 3V3 regulator (U3) can produce 200 mV (peak to peak) or more of ripple that may be enough to affect functional behavior.
+  * __Fix__: Remove the bypass capacitor (C52).
 
 
 ## Revision 0.1+
@@ -24,5 +31,9 @@ The first-produced LUNA hardware.
   * __Fix__: Pin 5 (NC) does not appear to have an internal bond-wire, and accordingly it should be safe to simply bridge pins 4 and 5 to properly connect VOUT to the 1V1 rail. This can be accomplished readily with a 0402 0R resistor. 
 * :warning: The symbols for the FPGA-attached LEDs were captured backwards in the schematic.
   * __Fix__: Place the LEDs according to the silkscreen; they should be placed 180-degrees from the schematic orientation.
+* :warning: The 60 MHz oscillator (Y1) appears to have too much jitter for the USB PHYs. This can result in failures of sustained USB transfers.
+  * __Fix__: Replace Y1 with SIT1602BC-73-33E-60.000000E.
+* :warning: The 3V3 regulator (U3) can produce 200 mV (peak to peak) or more of ripple that may be enough to affect functional behavior.
+  * __Fix__: Remove the bypass capacitor (C52).
 * :-1: The silkscreen incorrectly refers to LUNA as a USB hacking "mutitool".
   * __Fix__: Let your brain automatically correct the typo to "multitool".
