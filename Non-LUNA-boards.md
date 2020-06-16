@@ -14,3 +14,4 @@ Boards that run the Apollo _Debug Controller_ firmware are treated very similarl
 Minor | External Board Manufacturer | External Board Name
 ------|-----------------------------|-----------------------
 0     | Great Scott Gadgets         | Daisho
+255   | N/A                         | Any non-LUNA-ish board using the Apollo VID/PID.
