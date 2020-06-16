@@ -1,5 +1,15 @@
 The following USB Vendor ID (VID)/ Product ID (PID) pairs are currently allocated for LUNA projects:
 
+Vendor ID | Product ID | Purpose                   | Source
+----------|------------|---------------------------|----------
+  1D50    |    615C    | "Apollo" Debug Controller | OpenMoko project
+  1D50    |    615B    | Primary VID/PID           | OpenMoko project
+  16D0    |    05A5    | LUNA-Compatible Hardware  | Kate (@ktemkin)'s "pid-sublet" allocations
+  16D0    |    0F3B    | General experiments       | Kate (@ktemkin)'s "pid-sublet" allocations
+
+
+The following legacy Vendor ID / Product IDs are used on older firmware + gateware.
+
 Vendor ID | Product ID | Purpose             | Source
 ----------|------------|---------------------|----------
   16D0    |    05A5    | Primary VID/PID     | Kate (@ktemkin)'s "pid-sublet" allocations
