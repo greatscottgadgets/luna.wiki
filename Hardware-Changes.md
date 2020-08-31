@@ -8,7 +8,7 @@ Currently, there are no major issues with `r0.2` of LUNA. This is the most up-to
 
 * :warning: The 60 MHz oscillator (Y1) appears to have too much jitter for the USB PHYs. This can result in failures of sustained USB transfers.
   * __Fix__: Replace Y1 with SIT1602BC-73-33E-60.000000E.
-* :warning: The 3V3 regulator (U3) can produce 200 mV (peak to peak) or more of ripple that may be enough to affect functional behavior.
+* :warning: The 3V3 regulator (U3) can produce 200 mV (peak to peak) or more of ripple; while not observed, it's possible this may be enough to affect functional behavior.
   * __Fix__: Remove the bypass capacitor (C52).
 
 
