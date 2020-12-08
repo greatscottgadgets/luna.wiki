@@ -10,6 +10,8 @@ Currently, there are no major issues with `r0.2` of LUNA. This is the most up-to
   * __Fix__: Replace Y1 with SIT1602BC-73-33E-60.000000E.
 * :warning: The 3V3 regulator (U3) can produce 200 mV (peak to peak) or more of ripple; while not observed, it's possible this may be enough to affect functional behavior.
   * __Fix__: Remove the bypass capacitor (C52).
+* :warning: While powered down in pass-through mode (with power passing from a host connected to J4, through LUNA, to a device connected to J3), load switches U1 and U12 can oscillate, causing a small amount of current leakage. The FPGA LEDs (D2-D7) dimly illuminate.
+  * __Fix__: Change resistors R1 and R2 from 10K to 2.2K.
 
 
 ## Revision 0.1+
@@ -37,3 +39,5 @@ The first-produced LUNA hardware.
   * __Fix__: Remove the bypass capacitor (C52).
 * :-1: The silkscreen incorrectly refers to LUNA as a USB hacking "mutitool".
   * __Fix__: Let your brain automatically correct the typo to "multitool".
+* :warning: While powered down in pass-through mode (with power passing from a host connected to J4, through LUNA, to a device connected to J3), load switches U1 and U12 can oscillate, causing a small amount of current leakage. The FPGA LEDs (D2-D7) dimly illuminate.
+  * __Fix__: Change resistors R1 and R2 from 10K to 2.2K.
