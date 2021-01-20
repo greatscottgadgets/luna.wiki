@@ -3,8 +3,8 @@ This page documents the various test status of each of the major hardware featur
 Notation | Meaning
 ---------|--------
 ✅       | PASS
-✔️        | PASS with warnings or minor fixes in ECNs
-✖️        | FAIL, but can pass with plausible mods in the ECNs
+✔️        | PASS with warnings or minor fixes in [[Hardware Changes]] (ECNs)
+✖️        | FAIL, but can pass with plausible mods in [[Hardware Changes]] (ECNs)
 ❌       | FAIL
 ⏳       | partially tested; no fails *yet*
 |        | untested
