@@ -1,8 +1,29 @@
 LUNA is very much a work in progress, with each revision attempting to improve on previous ones. This document lists the changes in each produced revision, and any fixes needed to make a given revision fully functional.
 
+
+## Revision 0.3
+
+This is the most recent revision of LUNA. It has not yet been tested.
+
+
+## Revision 0.2+
+
+Revisions between `r0.2` and `r0.3` change the following:
+
+   * Micro-B USB connectors are replaced with Type-C.
+   * User I/O connections are greatly expanded and include two unpopulated Pmod connectors.
+   * The recovery mode (RVM) button is removed.
+   * The ATSAMD21 debug microcontroller is replaced with ATSAMD11.
+   * An additional load switch provides VBUS output on the Target Type-C port.
+   * The 1.8 V supply is eliminated with new HyperRAM operating at 3.3 V.
+   * The 60 MHz oscillator (Y1) is replaced, fixing the jitter issue.
+   * The 3V3 regulator (U3) is replaced, reducing ripple.
+   * Pass-through mode leakage is fixed by changing resistors.
+
+
 ## Revision 0.2
 
-Currently, there are no major issues with `r0.2` of LUNA. This is the most up-to-date hardware.
+Currently, there are no major issues with `r0.2` of LUNA. This is the most up-to-date hardware that has been fully tested.
 
 ### Issues and Fixes
 
