@@ -7,7 +7,7 @@ Notation | Meaning
 ✖️        | FAIL, but can pass with plausible mods in the ECNs
 ❌       | FAIL
 ⏳       | partially tested; no fails *yet*
-         | untested
+|        | untested
 
 ## Major Components / Basic Functionality ("smoke tests")
 
