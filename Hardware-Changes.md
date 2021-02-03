@@ -9,7 +9,6 @@ This is the most recent revision of LUNA. It has not yet been fully tested.
 
 * :warning: The board can be powered by the Sideband port but not the Host port in some cases. This appears to be due to the FPGA loading the CC pins just enough to pull the Rd resistance out of spec.
   * __Workaround__: Use a Type-A to Type-C cable instead of a Type-C to Type-C cable.
-  * __Possible Fix__: Replace Rd resistors (R32, R33, and possibly R34, R35, R36, and R37) with 5.49k±1% resistors.
 
 
 ## Revision 0.2+
