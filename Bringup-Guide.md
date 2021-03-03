@@ -1,3 +1,5 @@
+# DOCUMENT MOVED
+
 This is an outdated document! You probably want the [Bringup Guide](https://luna.readthedocs.io/en/latest/hardware/bringup_guide.html) from the current LUNA documentation.
 
 
