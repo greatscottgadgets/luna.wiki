@@ -1,3 +1,8 @@
+This is an outdated document! You probably want the [Bringup Guide](https://luna.readthedocs.io/en/latest/hardware/bringup_guide.html) from the current LUNA documentation.
+
+
+# Old Contents
+
 This guide is intended to help you bring up a LUNA board you've built yourself. If you've received your board from Great Scott Gadgets, it should already be set up, and you shouldn't need to follow these steps.
 
 ## Prerequisites
