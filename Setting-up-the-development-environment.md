@@ -1,3 +1,9 @@
+# DOCUMENT MOVED
+
+This is an outdated document! You probably want the [Getting Started Guide](https://luna.readthedocs.io/en/latest/getting_started.html) from the current LUNA documentation.
+
+# Old Content
+
 This guide highlights the installation / setup process for the `luna` gateware library. It focuses on getting the Python module (and prerequisites) up and running.
 
 ## Prerequisites
