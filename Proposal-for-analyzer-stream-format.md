@@ -14,7 +14,7 @@ Whilst we're changing the format, it would be good to look at how to include oth
 
 * Normally, packets will have valid CRC fields. We can both save bytes, and reduce CPU time needed for validation on the host, if we strip out the CRC fields of valid packets. This frees up two bytes from data packets, and 5 bits from token packets. Received packets that fail CRC checks must be stored as invalid packets.
 
-* The length of a data packet is at most 1024 bytes, so requires 11 bits to store. We can fit this in one length byte plus the spare nibble of the PID byte, whilst still having one further bit spare.
+* The length of a data packet is at most 1024 bytes, so requires 11 bits to store. We can fit this in one length byte plus the spare nibble of the PID byte. Data packets that exceed the maximum valid length must be stored as invalid packets.
 
 ## Timestamping
 
