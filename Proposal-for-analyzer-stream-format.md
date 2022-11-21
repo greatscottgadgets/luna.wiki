@@ -8,7 +8,7 @@ Whilst we're changing the format, it would be good to look at how to include oth
 
 * Rather than starting each packet with a length, we can begin each packet with its PID field. With the exception of data packets, all packets in USB have a fixed length determined by their PID. We only need to include a length with `DATA0`, `DATA1`, `DATA2` or `MDATA` packets. Packets with an invalid length for their PID must be treated as invalid packets.
 
-* One PID value, `0xF0`, is reserved and not valid on the wire. We can use this PID to indicate that an invalid packet or other event follows. In the case of an invalid packet we must include a length, and all bytes received on the wire including the PID field. This also allows for the case where the reserved PID is actually received on the wire.
+* One PID value is reserved and not valid on the wire. We can use this PID to indicate that an invalid packet or other event follows. In the case of an invalid packet we must include a length, and all bytes received on the wire including the PID field. This also allows for the case where the reserved PID is actually received on the wire.
 
 * The PID field has 4 redundant bits. There are only 16 PID values, which can be uniquely identified by their lower 4 bits. The upper bits are the inverse of the lower ones and serve as a check. We can free up the upper bits for other uses. Packets whose upper PID bits do not match their lower ones must be treated as invalid packets.
 
