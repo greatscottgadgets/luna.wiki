@@ -47,7 +47,7 @@ The stream format should allow for currently required event types with scope for
 #### Token packets (SOF, SETUP, IN, OUT, PING, SPLIT)
 | Byte | 0 | 1 | 2 | 3 |
 |--|--|--|--|--|
-| Data | pid[3:0], flags | payload[10:3] | payload[3:0], timestamp[12:8] | timestamp[7:0] |
+| Data | pid[3:0], flags | payload[10:3] | payload[2:0], timestamp[12:8] | timestamp[7:0] |
 
 #### Data packets (DATA0, DATA1, DATA2, MDATA)
 | Byte | 0 | 1 | 2 - N | N + 1 |
