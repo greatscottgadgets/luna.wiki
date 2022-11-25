@@ -69,9 +69,10 @@ Additional bytes may follow if any of the following flags are set:
 
 - The `late` flag indicates that the packet started too late for a 13-bit timestamp.
     - Note that for token packets this does not indicate the packet is invalid.
-    - A 16-bit timestamp will be included.
+    - A 16-bit timestamp will be used.
 - The `bad_crc` flag indicates that the CRC5 checksum did not match.
     - The CRC will be included as received.
+    - A 16-bit timestamp will be used.
 - The `babble` flag indicates that excess bytes followed the packet.
     - The babble length, `bablen`, will be included.
     - The babble bytes will follow at the end of the packet.
