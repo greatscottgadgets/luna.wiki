@@ -7,7 +7,7 @@ LUNA is a lightweight USB-hacking multi-tool. It's also a very much a work in pr
 
 ### Hardware Documentation
 * [Bringup Guide](https://luna.readthedocs.io/en/latest/hardware/bringup_guide.html)
-* [[Hardware Changes]] (ECNs)
+* [[Hardware Changes]]
 * [[Non-LUNA boards]] ("external boards")
 
 ### Gateware Documentation
